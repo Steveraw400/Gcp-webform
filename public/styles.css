@@ -1,0 +1,49 @@
+/* Simple modern design */
+body { font-family: system-ui, sans-serif; background: #f4f7fa; margin: 0; padding: 20px; }
+.container { max-width: 700px; margin: 40px auto; background: white; padding: 30px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+h1 { text-align: center; color: #1a73e8; }
+input, textarea, button {
+  width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ddd; border-radius: 8px; font-size: 16px;
+}
+button {
+  background: #1a73e8; color: white; font-weight: bold; cursor: pointer; border: none;
+}
+button:hover { background: #0d5ed4; }
+.preview-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 10px; margin: 15px 0; }
+.preview-grid img { width: 100%; border-radius: 8px; }
+.message { margin-top: 20px; padding: 15px; border-radius: 8px; text-align: center; font-weight: bold; }
+.success { background: #d4edda; color: #155724; }
+.error { background: #f8d7da; color: #721c24; }
+.required { color: red; }
+.thank-you {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.thank-you h1 {
+  color: #1a73e8;
+  font-size: 2.5rem;
+}
+
+.application-id {
+  font-size: 1.1rem;
+  margin: 20px 0;
+  background: #f0f7ff;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.new-app-btn {
+  background: #34a853;
+  color: white;
+  padding: 12px 30px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.new-app-btn:hover {
+  background: #2e8b47;
+}

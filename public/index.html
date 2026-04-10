@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Application Form</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container" id="formContainer">
+    <h1>Job Application Form</h1>
+    <form id="applicationForm">
+      <input type="text" name="fullName" placeholder="Full Name" required>
+      <input type="email" name="email" placeholder="Email Address" required>
+      <input type="tel" name="phone" placeholder="Phone Number">
+      <input type="text" name="position" placeholder="Position Applied For" required>
+      
+      <textarea name="coverLetter" rows="5" placeholder="Cover Letter / Why should we hire you?"></textarea>
+
+      <label>Resume / CV (PDF, DOC, DOCX) <span class="required">*</span></label>
+      <input type="file" name="resume" accept=".pdf,.doc,.docx" required>
+
+      <label>Profile Photo & Portfolio Images (max 5)</label>
+      <input type="file" id="images" name="images" accept="image/*" multiple>
+
+      <div id="preview" class="preview-grid"></div>
+
+      <button type="submit" id="submitBtn">Submit Application</button>
+    </form>
+  </div>
+
+  <!-- Thank You Screen -->
+  <div class="container thank-you" id="thankYouContainer" style="display: none;">
+    <h1>🎉 Thank You!</h1>
+    <p>Your application has been successfully submitted.</p>
+    <p class="application-id">Application ID: <strong id="appId"></strong></p>
+    <p>We will review your application and get back to you soon.</p>
+    
+    <button onclick="resetForm()" class="new-app-btn">Submit Another Application</button>
+  </div>
+
+  <div id="message"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
